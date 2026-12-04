@@ -2,9 +2,9 @@
 
 [![Refresh status](https://github.com/Jeffrey-dai17/montreal-internships/actions/workflows/refresh.yml/badge.svg)](https://github.com/Jeffrey-dai17/montreal-internships/actions/workflows/refresh.yml)
 
-Last successful check · 2026-12-04 07:53 UTC
+Last successful check · 2026-12-04 20:47 UTC
 
-**14 open listings** · Sorted by posting date, newest first.
+**12 open listings** · Sorted by posting date, newest first.
 
 Includes tech internships and co-ops that list Montréal as a work location. Multi-city roles qualify. Start terms and open status come from the source feed. All listed 2027 terms are included. Exact start dates are unspecified in this feed. Check the employer page for dates and availability.
 
@@ -15,11 +15,9 @@ Includes tech internships and co-ops that list Montréal as a work location. Mul
 | Flare | Software Developer Intern | Winter 2027 | Software | Montreal, QC, Canada | 2026-11-20 | [Apply](https://flare.bamboohr.com/careers/29/) |
 | Meta | Visiting Researcher Intern - AI Mentorship Program | Fall 2027 | AI/ML/Data | Montreal, QC, Canada | 2026-11-17 | [Apply](https://www.metacareers.com/jobs/1110284504699535) |
 | Angel Host | AI Product Engineer Intern Co-op | Winter 2027 | Software | Montreal, QC, Canada | 2026-11-17 | [Apply](https://angelhost.bamboohr.com/careers/123/) |
-| GIRO | Front-End Web Development Intern | Winter 2027 | Software | Montreal, QC, Canada | 2026-11-01 | [Apply](https://giro.wd10.myworkdayjobs.com/GIRO/job/Montreal-Rosemont/Hiver-2027---Stagiaire-en-dveloppement-web--Front-end_R-100000317) |
 | AtkinsRéalis | Business Intelligence Intern - Digital | Summer 2027 | AI/ML/Data | Montreal, QC, Canada | 2026-10-26 | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/CAQCMontral455-boul-Ren-Lvesque-Ouest/Stagiaire-en-intelligence-d-affaires--Digital_R-166691) |
 | Tower Research Capital | Software Developer Intern | Summer 2027 | Software | Montreal, QC, Canada | 2026-09-17 | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8212179) |
 | Capital de Recherche Tower | Software Developer Intern | Summer 2027 | Software | Montreal, QC, Canada | 2026-09-17 | [Apply](https://www.tower-research.ca/postes-vacants/?gh_jid=8212194) |
-| GIRO | Software Development and Artificial Intelligence Intern | Winter 2027 | Software | Montreal, QC, Canada | 2026-09-14 | [Apply](https://giro.wd10.myworkdayjobs.com/GIRO/job/Montreal-Rosemont/Hiver-2027---Stagiaire-en-dveloppement-logiciel-et-intelligence-artificielle_R-100000321) |
 | Trane Technologies | AI Intern - AI Product Management - AI Controls Integration | Summer 2027 | AI/ML/Data | Montreal, QC, Canada | 2026-09-01 | [Apply](https://careers.tranetechnologies.com/global/en/job/JR-7608) |
 | GIRO | Software Developer Intern - Algorithms and Operations Research | Winter 2027 | Software | Montreal, QC, Canada | 2026-08-31 | [Apply](https://giro.wd10.myworkdayjobs.com/GIRO/job/Montreal-Rosemont/Hiver-2027---Stagiaire-en-dveloppement-logiciel--Algorithmes-et-recherche-oprationnelle-_R-100000314) |
 | Google | Software Developer Intern | Summer 2027 | Software | Montreal, QC, Canada, Toronto, ON, Canada, Waterloo, ON, Canada | 2026-08-24 | [Apply](https://www.google.com/about/careers/applications/jobs/results/112518690523488966) |
