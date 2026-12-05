@@ -2,9 +2,9 @@
 
 [![Refresh status](https://github.com/Jeffrey-dai17/montreal-internships/actions/workflows/refresh.yml/badge.svg)](https://github.com/Jeffrey-dai17/montreal-internships/actions/workflows/refresh.yml)
 
-Last successful check · 2026-12-04 20:47 UTC
+Last successful check · 2026-12-05 07:41 UTC
 
-**12 open listings** · Sorted by posting date, newest first.
+**13 open listings** · Sorted by posting date, newest first.
 
 Includes tech internships and co-ops that list Montréal as a work location. Multi-city roles qualify. Start terms and open status come from the source feed. All listed 2027 terms are included. Exact start dates are unspecified in this feed. Check the employer page for dates and availability.
 
@@ -13,6 +13,7 @@ Includes tech internships and co-ops that list Montréal as a work location. Mul
 | KPMG | AI Builder Intern/Co-op | Summer 2027 | Software | Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada, Vancouver, BC, Canada | 2026-11-30 | [Apply](https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us) |
 | CAE | Business Intelligence and Applied AI Intern - Sustainable Procurement | Winter 2027 | AI/ML/Data | Montreal, QC, Canada | 2026-11-26 | [Apply](https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-GSS-157-Business-Intelligence-and-Applied-AI-Intern---Sustainable-Procurement_124528) |
 | Flare | Software Developer Intern | Winter 2027 | Software | Montreal, QC, Canada | 2026-11-20 | [Apply](https://flare.bamboohr.com/careers/29/) |
+| AON3D | Software Developer Intern | Winter 2027 | Hardware | Montreal, QC, Canada | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/aon3d/jobs/4504702009) |
 | Meta | Visiting Researcher Intern - AI Mentorship Program | Fall 2027 | AI/ML/Data | Montreal, QC, Canada | 2026-11-17 | [Apply](https://www.metacareers.com/jobs/1110284504699535) |
 | Angel Host | AI Product Engineer Intern Co-op | Winter 2027 | Software | Montreal, QC, Canada | 2026-11-17 | [Apply](https://angelhost.bamboohr.com/careers/123/) |
 | AtkinsRéalis | Business Intelligence Intern - Digital | Summer 2027 | AI/ML/Data | Montreal, QC, Canada | 2026-10-26 | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/CAQCMontral455-boul-Ren-Lvesque-Ouest/Stagiaire-en-intelligence-d-affaires--Digital_R-166691) |
