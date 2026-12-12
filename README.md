@@ -2,14 +2,15 @@
 
 [![Refresh status](https://github.com/Jeffrey-dai17/montreal-internships/actions/workflows/refresh.yml/badge.svg)](https://github.com/Jeffrey-dai17/montreal-internships/actions/workflows/refresh.yml)
 
-Last successful check · 2026-12-11 14:59 UTC
+Last successful check · 2026-12-12 09:30 UTC
 
-**14 open listings** · Sorted by posting date, newest first.
+**15 open listings** · Sorted by posting date, newest first.
 
 Includes tech internships and co-ops that list Montréal as a work location. Multi-city roles qualify. Start terms and open status come from the source feed. All listed 2027 terms are included. Exact start dates are unspecified in this feed. Check the employer page for dates and availability.
 
 | Employer | Role | Start term | Category | Locations | Posted | Application |
 | --- | --- | --- | --- | --- | --- | --- |
+| Alayacare | Fullstack Developer Intern | Summer 2027 | Software | Montreal, QC, Canada | 2026-12-11 | [Apply](https://alayacare.com/open-positions?gh_jid=8982651002) |
 | Royal Bank of Canada | Software Developer Co-op | Summer 2027 | Software | Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada, Vancouver, BC, Canada, Halifax Regional Municipality, NS, Canada | 2026-12-10 | [Apply](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627) |
 | KPMG | AI Builder Intern/Co-op | Summer 2027 | Software | Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada, Vancouver, BC, Canada | 2026-11-30 | [Apply](https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us) |
 | AON3D | Software Developer Intern | Winter 2027 | Hardware | Montreal, QC, Canada | 2026-11-20 | [Apply](https://job-boards.greenhouse.io/aon3d/jobs/4504702009) |
