@@ -2,7 +2,7 @@
 
 [![Refresh status](https://github.com/Jeffrey-dai17/montreal-internships/actions/workflows/refresh.yml/badge.svg)](https://github.com/Jeffrey-dai17/montreal-internships/actions/workflows/refresh.yml)
 
-Last successful check · 2026-12-13 04:22 UTC
+Last successful check · 2026-12-13 21:29 UTC
 
 **15 open listings** · Sorted by posting date, newest first.
 
