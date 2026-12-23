@@ -2,15 +2,16 @@
 
 [![Refresh status](https://github.com/Jeffrey-dai17/montreal-internships/actions/workflows/refresh.yml/badge.svg)](https://github.com/Jeffrey-dai17/montreal-internships/actions/workflows/refresh.yml)
 
-Last successful check · 2026-12-22 23:02 UTC
+Last successful check · 2026-12-23 05:57 UTC
 
-**20 open listings** · Sorted by posting date, newest first.
+**21 open listings** · Sorted by posting date, newest first.
 
 Includes tech internships and co-ops that list Montréal as a work location. Multi-city roles qualify. Start terms and open status come from the source feed. All listed 2027 terms are included. Exact start dates are unspecified in this feed. Check the employer page for dates and availability.
 
 | Employer | Role | Start term | Category | Locations | Posted | Application |
 | --- | --- | --- | --- | --- | --- | --- |
 | Sun Life | Data Analyst Intern | Summer 2027 | AI/ML/Data | Montreal, QC, Canada, Toronto, ON, Canada, Waterloo, ON, Canada | 2026-12-22 | [Apply](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313) |
+| Rio Tinto | Data Engineer Intern | Summer 2027 | AI/ML/Data | Montreal, QC, Canada, Labrador City, NL, Canada, Sept-Iles, QC, Canada | 2026-12-22 | [Apply](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056) |
 | Mirego | Software Developer Intern | Summer 2027 | Software | Montreal, QC, Canada, Québec City, QC, Canada | 2026-12-18 | [Apply](https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply) |
 | Mackenzie Investments | Investment Management Intern - AI Fixed Income | Summer 2027 | Software | Montreal, QC, Canada | 2026-12-15 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false) |
 | Royal Bank of Canada | Technology & Operations Developer Co-op - Software Developer | Summer 2027 | Software | Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada, Vancouver, BC, Canada, Halifax Regional Municipality, NS, Canada | 2026-12-14 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-1) |
