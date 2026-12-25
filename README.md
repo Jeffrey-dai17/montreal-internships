@@ -2,14 +2,21 @@
 
 [![Refresh status](https://github.com/Jeffrey-dai17/montreal-internships/actions/workflows/refresh.yml/badge.svg)](https://github.com/Jeffrey-dai17/montreal-internships/actions/workflows/refresh.yml)
 
-Last successful check · 2026-12-25 13:41 UTC
+Last successful check · 2026-12-25 22:50 UTC
 
-**21 open listings** · Sorted by posting date, newest first.
+**28 open listings** · Sorted by posting date, newest first.
 
 Includes tech internships and co-ops that list Montréal as a work location. Multi-city roles qualify. Start terms and open status come from the source feed. All listed 2027 terms are included. Exact start dates are unspecified in this feed. Check the employer page for dates and availability.
 
 | Employer | Role | Start term | Category | Locations | Posted | Application |
 | --- | --- | --- | --- | --- | --- | --- |
+| IBM | Application Modernization Developer Intern | Summer 2027 | Software | Montreal, QC, Canada, Toronto, ON, Canada | 2026-12-25 | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769) |
+| Deloitte | Technology and Transformation Intern - AI and Data, Data Modernization and Migration | Summer 2027 | AI/ML/Data | Montreal, QC, Canada | 2026-12-25 | [Apply](https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Tech-et-Transformation-IA-et-Donn%C3%A9es-Modernisation-et-migration-des-donn%C3%A9es-Stage-2027-Montr%C3%A9al-QC-H3B-4T9/1458191400/?ats=successfactors) |
+| Deloitte | Tech & Transformation Intern - AI & Data-Data Modernization & Migration | Summer 2027 | AI/ML/Data | Montreal, QC, Canada | 2026-12-25 | [Apply](https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-AI-&-Data-Data-Modernization-&-Migration-Internship-2027-Montreal-QC-H3B-4T9/1458191300/?ats=successfactors) |
+| Deloitte | Tech & Transformation Co-op/Intern - Engineering | Winter 2027 | Software | Montreal, QC, Canada, Toronto, ON, Canada | 2026-12-25 | [Apply](https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-Engineering-Co-opIntern-2027-Multiple-Locations-QC-H3B-4T9/1460588100/?ats=successfactors) |
+| Deloitte | Praticien en ingénierie Intern - Eai&D, Ingénierie | Summer 2027 | Software | Montreal, QC, Canada, Toronto, ON, Canada | 2026-12-25 | [Apply](https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Stage-2027-QC-H3B-4T9/1460588000/?ats=successfactors) |
+| Autodesk | Software Developer Intern - Time Tracking | Summer 2027 | Software | Montreal, QC, Canada | 2026-12-25 | [Apply](https://autodesk.eightfold.ai/careers/job/1443154567435) |
+| Autodesk | Cloud Developer Intern - Time Tracking | Summer 2027 | Software | Montreal, QC, Canada | 2026-12-25 | [Apply](https://autodesk.eightfold.ai/careers/job/1443154510155) |
 | Sun Life | Data Analyst Intern | Summer 2027 | AI/ML/Data | Montreal, QC, Canada, Toronto, ON, Canada, Waterloo, ON, Canada | 2026-12-22 | [Apply](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313) |
 | Rio Tinto | Data Engineer Intern | Summer 2027 | AI/ML/Data | Montreal, QC, Canada, Labrador City, NL, Canada, Sept-Iles, QC, Canada | 2026-12-22 | [Apply](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056) |
 | Mirego | Software Developer Intern | Summer 2027 | Software | Montreal, QC, Canada, Québec City, QC, Canada | 2026-12-18 | [Apply](https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply) |
