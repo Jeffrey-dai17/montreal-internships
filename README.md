@@ -2,9 +2,9 @@
 
 [![Refresh status](https://github.com/Jeffrey-dai17/montreal-internships/actions/workflows/refresh.yml/badge.svg)](https://github.com/Jeffrey-dai17/montreal-internships/actions/workflows/refresh.yml)
 
-Last successful check · 2026-12-30 19:28 UTC
+Last successful check · 2026-12-31 06:14 UTC
 
-**29 open listings** · Sorted by posting date, newest first.
+**31 open listings** · Sorted by posting date, newest first.
 
 Includes tech internships and co-ops that list Montréal as a work location. Multi-city roles qualify. Start terms and open status come from the source feed. All listed 2027 terms are included. Exact start dates are unspecified in this feed. Check the employer page for dates and availability.
 
@@ -20,6 +20,8 @@ Includes tech internships and co-ops that list Montréal as a work location. Mul
 | Sun Life | Data Analyst Intern | Summer 2027 | AI/ML/Data | Montreal, QC, Canada, Toronto, ON, Canada, Waterloo, ON, Canada | 2026-12-22 | [Apply](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313) |
 | Rio Tinto | Data Engineer Intern | Summer 2027 | AI/ML/Data | Montreal, QC, Canada, Labrador City, NL, Canada, Sept-Iles, QC, Canada | 2026-12-22 | [Apply](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056) |
 | Mirego | Software Developer Intern | Summer 2027 | Software | Montreal, QC, Canada, Québec City, QC, Canada | 2026-12-18 | [Apply](https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply) |
+| Activision-Blizzard | Gameplay Programmer Intern | Summer 2027 | Software | Montreal, QC, Canada | 2026-12-18 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Montreal---Activision--Beenox/Beenox-Stage-t-2027---Programmation-en-Jouabilit_R028424) |
+| Activision-Blizzard | Engine Programming Intern | Summer 2027 | Software | Montreal, QC, Canada | 2026-12-18 | [Apply](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Montreal---Activision--Beenox/Beenox-Stage-t-2027---Stagiaire-Programmation-de-Moteur_R028420) |
 | Mackenzie Investments | Investment Management Intern - AI Fixed Income | Summer 2027 | Software | Montreal, QC, Canada | 2026-12-15 | [Apply](https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false) |
 | CDPQ | Quantitative Finance Intern | Fall 2027 | Quant | Montreal, QC, Canada | 2026-12-15 | [Apply](https://cdpq.wd10.myworkdayjobs.com/CDPQ-recrutement-universitaire/job/Montreal/Bassin-de-stages---Finance-quantitative--ds-septembre-2027-_R05235) |
 | Royal Bank of Canada | Technology & Operations Developer Co-op - Software Developer | Summer 2027 | Software | Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada, Vancouver, BC, Canada, Halifax Regional Municipality, NS, Canada | 2026-12-14 | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-1) |
